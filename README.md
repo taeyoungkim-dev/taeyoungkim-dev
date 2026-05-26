@@ -8,4 +8,4 @@ I am currently preparing to pursue graduate studies in the field of Robotics.
 - **Reinforcement Learning (RL) Control**
 - **ROS2-based Autonomous Systems**
 
-**Email:** [taeyoung@example.com](mailto:taeyoung@example.com)
+**Email:** [goldrunty@gmail.com](mailto:goldrunty@gmail.com)
